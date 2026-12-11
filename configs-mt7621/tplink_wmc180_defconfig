@@ -1,0 +1,14 @@
+--flash NAND
+--mtdparts "256k(u-boot),1024k(res1),128k(factory_info),1024k(res2),128k(art),1024k(res3),512k(config),3840k(res4),-(firmware)"
+--model "TP-Link_WMC180"
+--kernel-offset 0x7c0000
+--reset-pin 8
+--wps-pin 6
+--sysled-pin 3
+--sysled2-pin 4
+--cpufreq 880
+--ramfreq 1200
+--ddrparam DDR3-128MiB
+--oldparam false
+--baudrate 57600
+--yes
